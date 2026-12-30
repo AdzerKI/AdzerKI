@@ -30,6 +30,8 @@ I design, build and run web products: backend, frontend, CI and the servers behi
 ### Open source
 
 [100+ merged pull requests](https://github.com/search?q=author%3AAdzerKI+is%3Apr+is%3Amerged+-user%3AAdzerKI+-user%3Aadzercms&type=pullrequests) in other projects, including
+[Magnitude](https://github.com/magnitudedev/magnitude/pulls?q=is%3Apr+is%3Amerged+author%3AAdzerKI),
+[Scalar](https://github.com/scalar/scalar/pulls?q=is%3Apr+is%3Amerged+author%3AAdzerKI),
 [Symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAdzerKI),
 [Istio](https://github.com/istio/istio/pulls?q=is%3Apr+is%3Amerged+author%3AAdzerKI),
 [Tetragon](https://github.com/cilium/tetragon/pulls?q=is%3Apr+is%3Amerged+author%3AAdzerKI),
