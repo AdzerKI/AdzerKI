@@ -43,4 +43,4 @@ I design, build and run web products: backend, frontend, CI and the servers behi
 
 ### Writing
 
-[Articles on Habr](https://habr.com/ru/users/kubanlan/articles/), in Russian: servers, CI, local AI models, PHP.
+[Articles on Habr](https://habr.com/ru/users/kubanlan/articles/): servers, CI, local AI models, PHP.
