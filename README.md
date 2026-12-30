@@ -1,19 +1,21 @@
 <table>
   <tr>
-    <td align="center" width="440">
+    <td width="440" valign="top">
       <a href="https://github.com/adzercms/adzercms">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="logos/adzercms-dark.svg">
-          <img src="logos/adzercms.svg" width="96" height="96" alt="AdzerCMS">
+          <img src="logos/adzercms.svg" width="56" height="56" align="left" hspace="12" alt="AdzerCMS">
         </picture>
-        <br><b>AdzerCMS</b>
+        <b>AdzerCMS</b>
       </a>
+      <br>Free CMS for company websites, online shops and account areas
     </td>
-    <td align="center" width="440">
+    <td width="440" valign="top">
       <a href="https://github.com/AdzerKI/adzersound">
-        <img src="logos/adzersound.svg" width="96" height="96" alt="AdzerSound">
-        <br><b>AdzerSound</b>
+        <img src="logos/adzersound.svg" width="56" height="56" align="left" hspace="12" alt="AdzerSound">
+        <b>AdzerSound</b>
       </a>
+      <br>Hi-Res sound from Windows to AV receivers over the network
     </td>
   </tr>
 </table>
